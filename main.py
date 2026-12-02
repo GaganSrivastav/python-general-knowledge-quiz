@@ -1,18 +1,18 @@
 def ask_question(question, correct_answer):
     """Ask one question and return 1 for a correct answer, otherwise 0."""
-    user_answer = input(question + "\\nYour answer: ").strip()
+    user_answer = input(question + "\nYour answer: ").strip()
 
     if user_answer.lower() == correct_answer.lower():
-        print("Correct! +1 point\\n")
+        print("Correct! +1 point\n")
         return 1
     else:
-        print(f"Incorrect. The correct answer is {correct_answer}.\\n")
+        print(f"Incorrect. The correct answer is {correct_answer}.\n")
         return 0
 
 
 def main():
     print("===== GENERAL KNOWLEDGE QUIZ =====")
-    print("Answer the following 3 questions.\\n")
+    print("Answer the following 3 questions.\n")
 
     score = 0
 
